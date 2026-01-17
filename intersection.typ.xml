@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Type definitions for intersection scenario -->
+<types>
+    <type id="default" priority="1" numLanes="2" speed="13.89" width="3.5"/>
+</types>

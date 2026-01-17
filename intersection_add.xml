@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<additional>
+    <!-- RSU positioned at the intersection (center point) -->
+    <rsu id="rsu0" x="1000.0" y="1000.0" radius="300" file="antenna.xml"/>
+    
+    <!-- Polygon for visualization of RSU coverage area -->
+    <poly id="rsu_coverage" type="coverage" color="0,255,0" fill="false" layer="1">
+        <shape>700,700 1300,700 1300,1300 700,1300 700,700</shape>
+    </poly>
+    
+    <!-- Communication parameters -->
+    <param key="device.c2x.radius" value="300"/>
+    
+    <!-- Vehicle re-insertion zones for maintaining constant count -->
+    <additionalFile file="circles_add.xml"/>
+</additional>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<launch>
+    <copy file="intersection.sumocfg"/>
+    <copy file="intersection_net.xml"/>
+    <copy file="intersection_rou.xml"/>
+    <copy file="intersection_add.xml"/>
+    <basedir path="/home/claude/"/>
+    <seed value="0"/>
+    
+    <!-- Vehicle insertion parameters to maintain constant vehicle count -->
+    <param key="--device.rerouting.probability" value="1"/>
+    <param key="--device.rerouting.period" value="60"/>
+    <param key="--device.rerouting.adaptation-interval" value="10"/>
+    <param key="--max-num-vehicles" value="20"/>
+    
+    <!-- Respawn vehicles when they exit -->
+    <param key="--keep-after-arrival" value="0"/>
+    <param key="--tripinfo-output" value="tripinfo.xml"/>
+    
+    <!-- Communication range parameters -->
+    <param key="--device.btreceiver.range" value="300"/>
+    <param key="--device.btsender.range" value="300"/>
+</launch>

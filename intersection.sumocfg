@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="intersection_net.xml"/>
+        <route-files value="intersection_rou.xml"/>
+        <additional-files value="intersection_add.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <processing>
+        <!-- Ensure all-way stop behavior -->
+        <collision.action value="teleport"/>
+        <collision.stoptime value="3"/>
+        <collision.check-junctions value="true"/>
+        
+        <!-- Vehicle insertion and management -->
+        <max-num-vehicles value="20"/>
+        <emergencydecel.warning-threshold value="1.0"/>
+        <time-to-teleport value="300"/>
+        <time-to-teleport.highways value="0"/>
+        <waiting-time-memory value="100"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.probability value="1"/>
+        <device.rerouting.period value="60"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="false"/>
+    </report>
+
+    <communication>
+        <!-- V2X communication parameters -->
+        <device.btreceiver.probability value="1"/>
+        <device.btsender.probability value="1"/>
+        <device.btreceiver.range value="300"/>
+        <device.btsender.range value="300"/>
+    </communication>
+
+</configuration>

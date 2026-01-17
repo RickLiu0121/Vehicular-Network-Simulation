@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+    <!-- Vehicle type definition -->
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="13.89" guiShape="passenger"/>
+
+    <!-- Routes definitions for all possible paths through the intersection -->
+    <!-- North to other directions -->
+    <route id="N2S" edges="NC CS"/>
+    <route id="N2E" edges="NC CE"/>
+    <route id="N2W" edges="NC CW"/>
+    
+    <!-- South to other directions -->
+    <route id="S2N" edges="SC CN"/>
+    <route id="S2E" edges="SC CE"/>
+    <route id="S2W" edges="SC CW"/>
+    
+    <!-- East to other directions -->
+    <route id="E2W" edges="EC CW"/>
+    <route id="E2N" edges="EC CN"/>
+    <route id="E2S" edges="EC CS"/>
+    
+    <!-- West to other directions -->
+    <route id="W2E" edges="WC CE"/>
+    <route id="W2N" edges="WC CN"/>
+    <route id="W2S" edges="WC CS"/>
+    
+    <!-- Flows to maintain constant vehicle count -->
+    <!-- From North -->
+    <flow id="flow_N2S" type="car" route="N2S" begin="0" end="3600" probability="0.1" departLane="free" departSpeed="max"/>
+    <flow id="flow_N2E" type="car" route="N2E" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    <flow id="flow_N2W" type="car" route="N2W" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    
+    <!-- From South -->
+    <flow id="flow_S2N" type="car" route="S2N" begin="0" end="3600" probability="0.1" departLane="free" departSpeed="max"/>
+    <flow id="flow_S2E" type="car" route="S2E" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    <flow id="flow_S2W" type="car" route="S2W" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    
+    <!-- From East -->
+    <flow id="flow_E2W" type="car" route="E2W" begin="0" end="3600" probability="0.1" departLane="free" departSpeed="max"/>
+    <flow id="flow_E2N" type="car" route="E2N" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    <flow id="flow_E2S" type="car" route="E2S" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    
+    <!-- From West -->
+    <flow id="flow_W2E" type="car" route="W2E" begin="0" end="3600" probability="0.1" departLane="free" departSpeed="max"/>
+    <flow id="flow_W2N" type="car" route="W2N" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+    <flow id="flow_W2S" type="car" route="W2S" begin="0" end="3600" probability="0.05" departLane="free" departSpeed="max"/>
+</routes>

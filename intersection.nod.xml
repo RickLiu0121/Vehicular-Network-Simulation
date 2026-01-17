@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Nodes definition for intersection scenario -->
+<nodes>
+    <!-- Center intersection node -->
+    <node id="C" x="0.0" y="0.0" type="allway_stop"/>
+    
+    <!-- Road endpoints - 1km away from center -->
+    <node id="N" x="0.0" y="1000.0" type="priority"/>
+    <node id="S" x="0.0" y="-1000.0" type="priority"/>
+    <node id="E" x="1000.0" y="0.0" type="priority"/>
+    <node id="W" x="-1000.0" y="0.0" type="priority"/>
+</nodes>
